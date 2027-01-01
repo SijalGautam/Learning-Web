@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Netflix Hero — Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- <div class="hero__bg" aria-hidden="true"></div> -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="#" class="site-header__logo" aria-label="Homepage">
+        <!-- replace with an SVG or img at final stage -->
+        <img src="Netflix-Logo.wine.svg" alt="" class="site-header_logo--img" aria-label="Logo svg">
+
+        <!-- <strong>NETFLIX</strong> -->
+      </a>
+
+      <nav class="site-header__nav" role="navigation" aria-label="Primary">
+        <a href="#" class="site-header__link">Help</a>
+        <a href="#" class="site-header__cta">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main" class="site-main" role="main">
+    <section class="hero" id="hero" role="region" aria-label="Promotional hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Unlimited movies, TV shows and more.</h1>
+          <p class="hero__sub">Watch anywhere. Cancel anytime.</p>
+
+          <form class="hero__form" action="#" method="GET" aria-label="Get started form">
+            <label class="visually-hidden" for="email">Email address</label>
+            <div class="hero__form-row">
+              <input id="email" class="hero__input" type="email" placeholder="Enter your email" required>
+              <button class="hero__button" type="submit">Get Started</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+style.css
+
+/* styles/styles.css
+   BEM: .block, .block__element, .block--modifier
+   Mobile-first base reset and simple readable defaults.
+*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #000000;
+    color: #fff;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    width: auto;
+    height: auto;
+    padding: .5rem 1rem;
+    background: #fff;
+    color: #000;
+    z-index: 999;
+    border-radius: 4px;
+}
+
+/* CSS variables & utilities (mobile-first) */
+:root {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-accent: #e50914; /* Netflix red */
+  --color-muted: rgba(255,255,255,0.75);
+  --container-max: 1100px;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+
+  --radius: 6px;
+  --fw-regular: 400;
+  --fw-semibold: 600;
+}
+
+/* visually-hidden / screen-reader helper */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+  border: 0; padding: 0; margin: -1px;
+}
+
+/* sensible focus styles */
+:focus {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* container helper */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+  max-width: var(--container-max);
+}
+.site-header__inner {
+    background: transparent;
+    position: absolute;
+    z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* padding-block: var(--space-sm); */
+}
+
+.site-header_logo--img {
+    height: 4em;
+  font-weight: var(--fw-semibold);
+  color: var( --color-accent);
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-size: 2em;
+}
+
+.site-header__nav {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+  
+}
+
+.site-header__link {
+  color: var(--color-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.site-header__cta {
+  background: var(--color-accent);
+  color: #fff;
+  padding: .5rem 1rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: var(--fw-semibold);
+}
+.site-header__cta:active { transform: translateY(1px); }
+
+/* Hero background & overlay */
+.hero {
+  position: relative;
+  min-height: 90vh; /* mobile-first */
+  display: flex;
+  align-items: center;
+  color: var(--color-text);
+  padding-block: var(--space-lg);
+  
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.6));
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("Background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(.45);
+  z-index: 0;
+  
+}
+
+/* Ensure content sits above background */
+.hero__inner { position: relative; z-index: 2; }
+.hero__content { max-width: 720px; }
+
+.hero__input {
+  padding: 6px;
+    margin-top: 49px;
+    margin-right: 15px;
+    border-radius: 6px;
+    border: 0px;
+}
+
+.hero__button {
+  padding: 6px;
+    border-radius: 6px;
+    background-color: var( --color-accent);
+    color: #fff;
+    border: 0px;
+}
+
+
